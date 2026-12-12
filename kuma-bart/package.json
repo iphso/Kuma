@@ -26,7 +26,7 @@
   "dependencies": {
     "fflate": "^0.8.2",
     "onnxruntime-web": "^1.20.1",
-    "webgpu-compute-kit": "file:../../webgpu-compute-kit"
+    "webgpu-compute-kit": "file:../../StoneLab/packages/webgpu-compute-kit"
   },
   "devDependencies": {
     "typescript": "^5.6.3",
